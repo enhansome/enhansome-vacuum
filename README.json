@@ -86,11 +86,11 @@
                 "id": 1264722786,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T06:35:41Z",
+                "last_commit": "2026-11-30T06:47:02Z",
                 "open_issues": 4,
                 "owner": "makerspet",
                 "repo": "oomwoo",
-                "stars": 13265,
+                "stars": 13281,
                 "topics": [
                   "3d-printing",
                   "arduino",
@@ -122,7 +122,7 @@
                 "id": 1286462587,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T08:18:42Z",
+                "last_commit": "2026-11-30T03:22:40Z",
                 "open_issues": 3,
                 "owner": "makerspet",
                 "repo": "oomwoo-pcb",
@@ -158,7 +158,7 @@
             "open_issues": 0,
             "owner": "Hypfer",
             "repo": "Valetudo",
-            "stars": 10084,
+            "stars": 10091,
             "topics": [
               "cloud-free",
               "dreame",
@@ -214,10 +214,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-03T14:59:30Z",
-            "open_issues": 20,
+            "open_issues": 19,
             "owner": "Tasshack",
             "repo": "dreame-vacuum",
-            "stars": 2326,
+            "stars": 2329,
             "topics": [
               "dreame",
               "dreamehome",
@@ -324,7 +324,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-02-20T03:21:16Z",
-            "open_issues": 168,
+            "open_issues": 169,
             "owner": "PiotrMachowski",
             "repo": "Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor",
             "stars": 1440,
@@ -425,7 +425,7 @@
             "open_issues": 61,
             "owner": "bmartin5692",
             "repo": "bumper",
-            "stars": 405,
+            "stars": 404,
             "topics": [
               "deebot",
               "ecovacs",
@@ -490,10 +490,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-29T16:15:26Z",
-            "open_issues": 60,
+            "open_issues": 62,
             "owner": "Python-roborock",
             "repo": "python-roborock",
-            "stars": 256,
+            "stars": 257,
             "topics": []
           },
           "first_seen": "2026-11-17T23:49:34.450Z"
@@ -531,7 +531,7 @@
             "id": 639490707,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T21:55:39Z",
+            "last_commit": "2026-12-01T02:11:20Z",
             "open_issues": 1,
             "owner": "sca075",
             "repo": "mqtt_vacuum_camera",
@@ -637,7 +637,7 @@
             "open_issues": 2,
             "owner": "codetiger",
             "repo": "VacuumTiger",
-            "stars": 44,
+            "stars": 46,
             "topics": [
               "firmware",
               "open-source",
@@ -725,7 +725,7 @@
                 "open_issues": 102,
                 "owner": "hybridgroup",
                 "repo": "gobot",
-                "stars": 9502,
+                "stars": 9503,
                 "topics": [
                   "arduino",
                   "beaglebone",
@@ -774,7 +774,7 @@
                 "open_issues": 241,
                 "owner": "cartographer-project",
                 "repo": "cartographer",
-                "stars": 8022,
+                "stars": 8024,
                 "topics": [
                   "localization",
                   "mapping",
@@ -868,7 +868,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:05:17.142Z",
+    "last_updated": "2026-12-01T07:40:51.997Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of free and open source software and hardware to build and control a robot vacuum.",
